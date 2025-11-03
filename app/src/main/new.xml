@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:layout_margin="8dp" app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android_orientation="vertical">
+
+        <!-- Header Postingan (Profil, Username, Menu) -->
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView android:id="@+id/iv_profile" android:layout_width="36dp"
+                android:layout_height="36dp" android:layout_alignParentStart="true"
+                android:layout_centerVertical="true" android:src="@mipmap/ic_launcher_round" />
+
+            <TextView android:id="@+id/tv_username" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_centerVertical="true"
+                android:layout_toEndOf="@id/iv_profile" android:layout_marginStart="12dp"
+                android:text="username" android:textStyle="bold"
+                android:textColor="@android:color/black" />
+
+            <ImageView android:id="@+id/iv_menu" android out_width="24dp"
+                android:layout_height="24dp" android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@drawable/ic_more_vert" /> <!-- Pastikan Anda punya ikon ini -->
+
+        </RelativeLayout>
+
+        <!-- Gambar Postingan -->
+        <ImageView android:id="@+id/iv_post_image" android:layout_width="match_parent"
+            android:layout_height="250dp" android:scaleType="centerCrop" />
+
+        <!-- Caption -->
+        <TextView android:id="@+id/tv_caption" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:padding="12dp"
+            android:text="Ini adalah caption postingan." />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
